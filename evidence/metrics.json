@@ -1,0 +1,97 @@
+{
+  "pool": {
+    "n": 500,
+    "scene_groups": 12,
+    "hard": 93
+  },
+  "baseline": {
+    "k": 20,
+    "scene_groups": 9,
+    "hard": 2,
+    "mean_pairwise_cos": 0.1213192418217659,
+    "max_pairwise_cos": 0.45199888944625854,
+    "coverage_dist": 0.6241119503974915,
+    "pairs_reviewed": 15,
+    "pairs_flagged": 0,
+    "pairs_near_duplicate": 0
+  },
+  "proposed": {
+    "k": 20,
+    "scene_groups": 7,
+    "hard": 1,
+    "mean_pairwise_cos": 0.1319005936384201,
+    "max_pairwise_cos": 0.45033225417137146,
+    "coverage_dist": 0.5647466778755188,
+    "pairs_reviewed": 15,
+    "pairs_flagged": 0,
+    "pairs_near_duplicate": 0
+  },
+  "robustness_30seeds": {
+    "baseline": {
+      "scene_groups": [
+        7.2667,
+        1.1813
+      ],
+      "hard": [
+        3.5,
+        1.2042
+      ],
+      "mean_pairwise_cos": [
+        0.143,
+        0.0194
+      ],
+      "coverage_dist": [
+        0.6257,
+        0.0102
+      ],
+      "pairs_flagged": [
+        0.0,
+        0.0
+      ]
+    },
+    "proposed": {
+      "scene_groups": [
+        6.3667,
+        0.9123
+      ],
+      "hard": [
+        3.3,
+        1.3454
+      ],
+      "mean_pairwise_cos": [
+        0.1345,
+        0.0126
+      ],
+      "coverage_dist": [
+        0.5632,
+        0.0056
+      ],
+      "pairs_flagged": [
+        0.0,
+        0.0
+      ]
+    },
+    "ablation_kcenter": {
+      "scene_groups": [
+        8.0,
+        0.9661
+      ],
+      "hard": [
+        1.7333,
+        0.9638
+      ],
+      "mean_pairwise_cos": [
+        0.0495,
+        0.0024
+      ],
+      "coverage_dist": [
+        0.6655,
+        0.0138
+      ],
+      "pairs_flagged": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

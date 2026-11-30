@@ -1,23 +1,23 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "T006",
   "track": "C",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "coco-val2017-ccby-pool500-seed16",
     "evaluation_unit": "image",
     "baseline": {
-      "name": "",
-      "seed": null
+      "name": "Chọn ngẫu nhiên đều trên kho",
+      "seed": 16
     },
     "proposed": {
-      "name": "",
-      "seed": null
+      "name": "K-means (K cụm) trên embedding ResNet-50, lấy ảnh gần tâm nhất mỗi cụm",
+      "seed": 16
     },
-    "split_rule": "",
-    "verification_rule": "",
-    "k": 15,
-    "pair_review_rule": "",
-    "hard_sample_rule": ""
+    "split_rule": "Kho = 500 ảnh lấy ngẫu nhiên (seed 16) từ 1274 ảnh COCO val2017 có giấy phép CC BY 2.0 hoặc CC BY-SA 2.0; cả hai cách chọn K ảnh từ đúng kho này, role=pool. Không phương pháp nào được nhìn nhãn COCO.",
+    "verification_rule": "Dùng nhãn ground-truth COCO (độc lập với cả hai cách chọn): scene_id = supercategory có tổng diện tích đối tượng lớn nhất trong ảnh (unknown nếu ảnh không có nhãn); toàn bộ 40 ảnh được xem lại bằng mắt trên evidence/selected_*.jpg.",
+    "k": 20,
+    "pair_review_rule": "Với mỗi cách: ghép từng ảnh đã chọn với ảnh gần nhất (cosine embedding) trong cùng danh sách, mỗi cặp không thứ tự ghi một lần (15 cặp/cách). Sàng lọc tự động cosine >= 0.90 hoặc Hamming dHash-64 <= 10, sau đó xem bằng mắt trên evidence/pairs_*.jpg để chốt near_duplicate.",
+    "hard_sample_rule": "Mẫu khó = ảnh có ít nhất một đối tượng person không phải crowd với diện tích mask < 32x32 px (ngưỡng 'small' của COCO), tức người nhỏ dễ bị mô hình bỏ sót."
   }
 }
