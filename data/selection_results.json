@@ -1,0 +1,532 @@
+{
+  "pool_size": 140,
+  "k": 20,
+  "seed": 16,
+  "top_pairs_per_method": 15,
+  "baseline": {
+    "selected": [
+      {
+        "rank": 1,
+        "sample_id": "img-088",
+        "filename": "img-088.jpg",
+        "category": "Traffic_congestion",
+        "group_id": "cat-traffic-congestion",
+        "uncertainty": 0.9093,
+        "top1_pred": "parking meter (0.09)"
+      },
+      {
+        "rank": 2,
+        "sample_id": "img-016",
+        "filename": "img-016.jpg",
+        "category": "Streets_in_Tokyo",
+        "group_id": "cat-streets-in-tokyo",
+        "uncertainty": 0.8995,
+        "top1_pred": "turnstile (0.10)"
+      },
+      {
+        "rank": 3,
+        "sample_id": "img-066",
+        "filename": "img-066.jpg",
+        "category": "Streets_in_Hanoi",
+        "group_id": "cat-streets-in-hanoi",
+        "uncertainty": 0.894,
+        "top1_pred": "unicycle (0.11)"
+      },
+      {
+        "rank": 4,
+        "sample_id": "img-065",
+        "filename": "img-065.jpg",
+        "category": "Streets_in_Hanoi",
+        "group_id": "cat-streets-in-hanoi",
+        "uncertainty": 0.8937,
+        "top1_pred": "barn (0.11)"
+      },
+      {
+        "rank": 5,
+        "sample_id": "img-043",
+        "filename": "img-043.jpg",
+        "category": "Streets_in_New_York_City",
+        "group_id": "cat-streets-in-new-york-city",
+        "uncertainty": 0.8907,
+        "top1_pred": "ambulance (0.11)"
+      },
+      {
+        "rank": 6,
+        "sample_id": "img-076",
+        "filename": "img-076.jpg",
+        "category": "Streets_in_Ho_Chi_Minh_City",
+        "group_id": "cat-streets-in-ho-chi-minh-city",
+        "uncertainty": 0.8817,
+        "top1_pred": "trolleybus (0.12)"
+      },
+      {
+        "rank": 7,
+        "sample_id": "img-037",
+        "filename": "img-037.jpg",
+        "category": "Streets_in_New_York_City",
+        "group_id": "cat-streets-in-new-york-city",
+        "uncertainty": 0.8781,
+        "top1_pred": "viaduct (0.12)"
+      },
+      {
+        "rank": 8,
+        "sample_id": "img-111",
+        "filename": "img-111.jpg",
+        "category": "Bicycles_in_Amsterdam",
+        "group_id": "cat-bicycles-in-amsterdam",
+        "uncertainty": 0.8754,
+        "top1_pred": "cash machine (0.12)"
+      },
+      {
+        "rank": 9,
+        "sample_id": "img-017",
+        "filename": "img-017.jpg",
+        "category": "Streets_in_Tokyo",
+        "group_id": "cat-streets-in-tokyo",
+        "uncertainty": 0.8711,
+        "top1_pred": "jinrikisha (0.13)"
+      },
+      {
+        "rank": 10,
+        "sample_id": "img-032",
+        "filename": "img-032.jpg",
+        "category": "Streets_in_Paris",
+        "group_id": "cat-streets-in-paris",
+        "uncertainty": 0.871,
+        "top1_pred": "barbershop (0.13)"
+      },
+      {
+        "rank": 11,
+        "sample_id": "img-021",
+        "filename": "img-021.png",
+        "category": "Streets_in_Tokyo",
+        "group_id": "cat-streets-in-tokyo",
+        "uncertainty": 0.8692,
+        "top1_pred": "triumphal arch (0.13)"
+      },
+      {
+        "rank": 12,
+        "sample_id": "img-136",
+        "filename": "img-136.jpg",
+        "category": "Streets_in_Singapore",
+        "group_id": "cat-streets-in-singapore",
+        "uncertainty": 0.8675,
+        "top1_pred": "unicycle (0.13)"
+      },
+      {
+        "rank": 13,
+        "sample_id": "img-126",
+        "filename": "img-126.jpg",
+        "category": "Streets_in_Seoul",
+        "group_id": "cat-streets-in-seoul",
+        "uncertainty": 0.8577,
+        "top1_pred": "streetcar (0.14)"
+      },
+      {
+        "rank": 14,
+        "sample_id": "img-120",
+        "filename": "img-120.jpg",
+        "category": "Streets_in_London",
+        "group_id": "cat-streets-in-london",
+        "uncertainty": 0.8577,
+        "top1_pred": "traffic light (0.14)"
+      },
+      {
+        "rank": 15,
+        "sample_id": "img-025",
+        "filename": "img-025.jpg",
+        "category": "Streets_in_Paris",
+        "group_id": "cat-streets-in-paris",
+        "uncertainty": 0.8573,
+        "top1_pred": "horse cart (0.14)"
+      },
+      {
+        "rank": 16,
+        "sample_id": "img-020",
+        "filename": "img-020.jpg",
+        "category": "Streets_in_Tokyo",
+        "group_id": "cat-streets-in-tokyo",
+        "uncertainty": 0.8491,
+        "top1_pred": "stage (0.15)"
+      },
+      {
+        "rank": 17,
+        "sample_id": "img-036",
+        "filename": "img-036.jpg",
+        "category": "Streets_in_New_York_City",
+        "group_id": "cat-streets-in-new-york-city",
+        "uncertainty": 0.8486,
+        "top1_pred": "park bench (0.15)"
+      },
+      {
+        "rank": 18,
+        "sample_id": "img-052",
+        "filename": "img-052.jpg",
+        "category": "Motorcycles_in_Vietnam",
+        "group_id": "cat-motorcycles-in-vietnam",
+        "uncertainty": 0.8474,
+        "top1_pred": "golfcart (0.15)"
+      },
+      {
+        "rank": 19,
+        "sample_id": "img-080",
+        "filename": "img-080.jpg",
+        "category": "Streets_in_Ho_Chi_Minh_City",
+        "group_id": "cat-streets-in-ho-chi-minh-city",
+        "uncertainty": 0.8472,
+        "top1_pred": "accordion (0.15)"
+      },
+      {
+        "rank": 20,
+        "sample_id": "img-089",
+        "filename": "img-089.jpg",
+        "category": "Traffic_congestion",
+        "group_id": "cat-traffic-congestion",
+        "uncertainty": 0.8364,
+        "top1_pred": "trailer truck (0.16)"
+      }
+    ],
+    "candidate_pairs": [
+      {
+        "left_id": "img-036",
+        "right_id": "img-037",
+        "cosine_sim": 0.9204
+      },
+      {
+        "left_id": "img-065",
+        "right_id": "img-066",
+        "cosine_sim": 0.9027
+      },
+      {
+        "left_id": "img-076",
+        "right_id": "img-120",
+        "cosine_sim": 0.7507
+      },
+      {
+        "left_id": "img-020",
+        "right_id": "img-126",
+        "cosine_sim": 0.7462
+      },
+      {
+        "left_id": "img-025",
+        "right_id": "img-136",
+        "cosine_sim": 0.7419
+      },
+      {
+        "left_id": "img-076",
+        "right_id": "img-136",
+        "cosine_sim": 0.7283
+      },
+      {
+        "left_id": "img-025",
+        "right_id": "img-120",
+        "cosine_sim": 0.7263
+      },
+      {
+        "left_id": "img-017",
+        "right_id": "img-136",
+        "cosine_sim": 0.7249
+      },
+      {
+        "left_id": "img-020",
+        "right_id": "img-136",
+        "cosine_sim": 0.7223
+      },
+      {
+        "left_id": "img-052",
+        "right_id": "img-076",
+        "cosine_sim": 0.7189
+      },
+      {
+        "left_id": "img-052",
+        "right_id": "img-136",
+        "cosine_sim": 0.7189
+      },
+      {
+        "left_id": "img-017",
+        "right_id": "img-032",
+        "cosine_sim": 0.7126
+      },
+      {
+        "left_id": "img-025",
+        "right_id": "img-076",
+        "cosine_sim": 0.7062
+      },
+      {
+        "left_id": "img-017",
+        "right_id": "img-043",
+        "cosine_sim": 0.7002
+      },
+      {
+        "left_id": "img-036",
+        "right_id": "img-043",
+        "cosine_sim": 0.6973
+      }
+    ],
+    "unique_categories": 11,
+    "mean_uncertainty": 0.8701
+  },
+  "proposed": {
+    "selected": [
+      {
+        "rank": 1,
+        "sample_id": "img-088",
+        "filename": "img-088.jpg",
+        "category": "Traffic_congestion",
+        "group_id": "cat-traffic-congestion",
+        "uncertainty": 0.9093,
+        "top1_pred": "parking meter (0.09)"
+      },
+      {
+        "rank": 2,
+        "sample_id": "img-016",
+        "filename": "img-016.jpg",
+        "category": "Streets_in_Tokyo",
+        "group_id": "cat-streets-in-tokyo",
+        "uncertainty": 0.8995,
+        "top1_pred": "turnstile (0.10)"
+      },
+      {
+        "rank": 3,
+        "sample_id": "img-066",
+        "filename": "img-066.jpg",
+        "category": "Streets_in_Hanoi",
+        "group_id": "cat-streets-in-hanoi",
+        "uncertainty": 0.894,
+        "top1_pred": "unicycle (0.11)"
+      },
+      {
+        "rank": 4,
+        "sample_id": "img-043",
+        "filename": "img-043.jpg",
+        "category": "Streets_in_New_York_City",
+        "group_id": "cat-streets-in-new-york-city",
+        "uncertainty": 0.8907,
+        "top1_pred": "ambulance (0.11)"
+      },
+      {
+        "rank": 5,
+        "sample_id": "img-076",
+        "filename": "img-076.jpg",
+        "category": "Streets_in_Ho_Chi_Minh_City",
+        "group_id": "cat-streets-in-ho-chi-minh-city",
+        "uncertainty": 0.8817,
+        "top1_pred": "trolleybus (0.12)"
+      },
+      {
+        "rank": 6,
+        "sample_id": "img-037",
+        "filename": "img-037.jpg",
+        "category": "Streets_in_New_York_City",
+        "group_id": "cat-streets-in-new-york-city",
+        "uncertainty": 0.8781,
+        "top1_pred": "viaduct (0.12)"
+      },
+      {
+        "rank": 7,
+        "sample_id": "img-111",
+        "filename": "img-111.jpg",
+        "category": "Bicycles_in_Amsterdam",
+        "group_id": "cat-bicycles-in-amsterdam",
+        "uncertainty": 0.8754,
+        "top1_pred": "cash machine (0.12)"
+      },
+      {
+        "rank": 8,
+        "sample_id": "img-017",
+        "filename": "img-017.jpg",
+        "category": "Streets_in_Tokyo",
+        "group_id": "cat-streets-in-tokyo",
+        "uncertainty": 0.8711,
+        "top1_pred": "jinrikisha (0.13)"
+      },
+      {
+        "rank": 9,
+        "sample_id": "img-136",
+        "filename": "img-136.jpg",
+        "category": "Streets_in_Singapore",
+        "group_id": "cat-streets-in-singapore",
+        "uncertainty": 0.8675,
+        "top1_pred": "unicycle (0.13)"
+      },
+      {
+        "rank": 10,
+        "sample_id": "img-080",
+        "filename": "img-080.jpg",
+        "category": "Streets_in_Ho_Chi_Minh_City",
+        "group_id": "cat-streets-in-ho-chi-minh-city",
+        "uncertainty": 0.8472,
+        "top1_pred": "accordion (0.15)"
+      },
+      {
+        "rank": 11,
+        "sample_id": "img-071",
+        "filename": "img-071.jpg",
+        "category": "Streets_in_Ho_Chi_Minh_City",
+        "group_id": "cat-streets-in-ho-chi-minh-city",
+        "uncertainty": 0.8172,
+        "top1_pred": "picket fence (0.18)"
+      },
+      {
+        "rank": 12,
+        "sample_id": "img-008",
+        "filename": "img-008.jpg",
+        "category": "Buses_in_London",
+        "group_id": "cat-buses-in-london",
+        "uncertainty": 0.8137,
+        "top1_pred": "jinrikisha (0.19)"
+      },
+      {
+        "rank": 13,
+        "sample_id": "img-099",
+        "filename": "img-099.jpg",
+        "category": "Pedestrian_crossings",
+        "group_id": "cat-pedestrian-crossings",
+        "uncertainty": 0.7979,
+        "top1_pred": "unicycle (0.20)"
+      },
+      {
+        "rank": 14,
+        "sample_id": "img-035",
+        "filename": "img-035.jpg",
+        "category": "Streets_in_New_York_City",
+        "group_id": "cat-streets-in-new-york-city",
+        "uncertainty": 0.7708,
+        "top1_pred": "geyser (0.23)"
+      },
+      {
+        "rank": 15,
+        "sample_id": "img-091",
+        "filename": "img-091.jpg",
+        "category": "Pedestrian_crossings",
+        "group_id": "cat-pedestrian-crossings",
+        "uncertainty": 0.7673,
+        "top1_pred": "maze (0.23)"
+      },
+      {
+        "rank": 16,
+        "sample_id": "img-078",
+        "filename": "img-078.jpg",
+        "category": "Streets_in_Ho_Chi_Minh_City",
+        "group_id": "cat-streets-in-ho-chi-minh-city",
+        "uncertainty": 0.7484,
+        "top1_pred": "chainlink fence (0.25)"
+      },
+      {
+        "rank": 17,
+        "sample_id": "img-104",
+        "filename": "img-104.jpg",
+        "category": "Taxis_in_New_York_City",
+        "group_id": "cat-taxis-in-new-york-city",
+        "uncertainty": 0.6666,
+        "top1_pred": "gas pump (0.33)"
+      },
+      {
+        "rank": 18,
+        "sample_id": "img-101",
+        "filename": "img-101.jpg",
+        "category": "Taxis_in_New_York_City",
+        "group_id": "cat-taxis-in-new-york-city",
+        "uncertainty": 0.622,
+        "top1_pred": "pick (0.38)"
+      },
+      {
+        "rank": 19,
+        "sample_id": "img-051",
+        "filename": "img-051.jpg",
+        "category": "Motorcycles_in_Vietnam",
+        "group_id": "cat-motorcycles-in-vietnam",
+        "uncertainty": 0.5693,
+        "top1_pred": "scoreboard (0.43)"
+      },
+      {
+        "rank": 20,
+        "sample_id": "img-094",
+        "filename": "img-094.jpg",
+        "category": "Pedestrian_crossings",
+        "group_id": "cat-pedestrian-crossings",
+        "uncertainty": 0.5621,
+        "top1_pred": "flagpole (0.44)"
+      }
+    ],
+    "candidate_pairs": [
+      {
+        "left_id": "img-076",
+        "right_id": "img-136",
+        "cosine_sim": 0.7283
+      },
+      {
+        "left_id": "img-017",
+        "right_id": "img-136",
+        "cosine_sim": 0.7249
+      },
+      {
+        "left_id": "img-099",
+        "right_id": "img-136",
+        "cosine_sim": 0.7142
+      },
+      {
+        "left_id": "img-008",
+        "right_id": "img-017",
+        "cosine_sim": 0.701
+      },
+      {
+        "left_id": "img-017",
+        "right_id": "img-043",
+        "cosine_sim": 0.7002
+      },
+      {
+        "left_id": "img-076",
+        "right_id": "img-099",
+        "cosine_sim": 0.6956
+      },
+      {
+        "left_id": "img-037",
+        "right_id": "img-066",
+        "cosine_sim": 0.6913
+      },
+      {
+        "left_id": "img-066",
+        "right_id": "img-076",
+        "cosine_sim": 0.685
+      },
+      {
+        "left_id": "img-043",
+        "right_id": "img-136",
+        "cosine_sim": 0.6706
+      },
+      {
+        "left_id": "img-008",
+        "right_id": "img-136",
+        "cosine_sim": 0.6688
+      },
+      {
+        "left_id": "img-037",
+        "right_id": "img-043",
+        "cosine_sim": 0.6672
+      },
+      {
+        "left_id": "img-066",
+        "right_id": "img-136",
+        "cosine_sim": 0.6661
+      },
+      {
+        "left_id": "img-088",
+        "right_id": "img-099",
+        "cosine_sim": 0.6616
+      },
+      {
+        "left_id": "img-016",
+        "right_id": "img-136",
+        "cosine_sim": 0.6574
+      },
+      {
+        "left_id": "img-017",
+        "right_id": "img-099",
+        "cosine_sim": 0.6516
+      }
+    ],
+    "unique_categories": 11,
+    "mean_uncertainty": 0.7975
+  }
+}
