@@ -1,23 +1,23 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "2A202603140",
   "track": "C",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "wikimedia-urban-traffic-pool-v1 (140 open-licensed images across 15 categories)",
     "evaluation_unit": "image",
     "baseline": {
-      "name": "",
+      "name": "Top-K Low-Confidence Uncertainty Sampling (MobileNetV3-Small)",
       "seed": null
     },
     "proposed": {
-      "name": "",
-      "seed": null
+      "name": "Uncertainty-Guided K-Means Diversity Sampling in MobileNetV3-Small Embedding Space",
+      "seed": 16
     },
-    "split_rule": "",
-    "verification_rule": "",
-    "k": 15,
-    "pair_review_rule": "",
-    "hard_sample_rule": ""
+    "split_rule": "Cả hai phương pháp chọn K=20 ảnh từ cùng kho ứng viên pool gồm 140 ảnh mở (role=pool, rights_status=allowed).",
+    "verification_rule": "Kiểm tra độc lập bằng mắt trên lưới ảnh 4x5 (contact sheet) để xác định nhóm cảnh trực quan (scene_id), nhãn mẫu khó (verified) và cặp ảnh gần trùng (near_duplicate).",
+    "k": 20,
+    "pair_review_rule": "Tính cosine similarity trên embedding MobileNetV3-Small cho toàn bộ C(20,2)=190 cặp trong mỗi phương pháp, sau đó lấy đúng top-15 cặp có độ tương đồng cao nhất của mỗi phương pháp để kiểm tra gần trùng bằng mắt.",
+    "hard_sample_rule": "Ảnh được xác nhận là mẫu khó (verified=true) nếu thuộc bối cảnh giao thông/đường phố và thỏa ít nhất 1 tiêu chí: (1) phương tiện/người đi bộ bị che khuất hoặc mật độ dày đặc; (2) ánh sáng yếu/ban đêm/chói sáng/ảnh cổ chất lượng thấp hoặc có nhiễu thị giác; (3) cảnh đường phố bất thường như tai nạn, ùn tắc hoặc đống đổ nát/tuyết cản trở. Ảnh ngoài miền (hoa, tem dán, biển hiệu không có giao thông) hoặc ảnh ban ngày rõ nét ít vật cản đánh verified=false."
   }
 }
